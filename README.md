@@ -23,7 +23,7 @@ The original data are available from their publishers and are not redistributed 
 
 - Geoscience BC Report 2008-04, QUEST airborne magnetic survey: https://www.geosciencebc.com/major-projects/quest/
 - Geoscience BC Report 2013-14, rock properties: https://www.geosciencebc.com/projects/2009-001/
-- BC Geological Survey assessment report ARIS 28712, drill logs: https://apps.nrs.gov.bc.ca/pub/aris/Report/28712.pdf
+- BC Geological Survey assessment report ARIS 28712, drill logs: https://apps.nrs.gov.bc.ca/pub/aris/Detail/28712
 
 ## Acknowledgements
 
